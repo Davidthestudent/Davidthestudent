@@ -1,6 +1,6 @@
 # David Zunduev
 
-**AI Engineer · Vienna, Austria** · building LLM systems that have to be measured, not just demoed.
+**AI Engineer** · building LLM systems that have to be measured, not just demoed.
 
 I work on production AI in healthcare: an AI scribe that writes clinical charts from telehealth visits, a document-intelligence pipeline (OCR → translation → summarisation → structured write-back), an LLM/agent classifier for operational items, and RAG search over medical records. Before that: 4 years of ML and analytics in fintech and telehealth (CatBoost fraud detection, no-show prediction, product analytics layers). B.Sc. Artificial Intelligence at JKU Linz.
 
